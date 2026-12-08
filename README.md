@@ -33,10 +33,10 @@ I sit between **finance** and **technology**. I'm finishing an MBA in Business A
 
 | Project | What it does | Stack | Try it |
 |---|---|---|---|
-| [**Market Agent**](https://github.com/MrRajput007/Market-Agent-) | Competitor-intelligence app: enter an industry and keywords, get the top competitors from live web search | Python · Streamlit · Google Custom Search API | [Run locally](https://github.com/MrRajput007/Market-Agent-#quick-start) |
-| [**Air Cargo Supply-Chain ML**](https://github.com/MrRajput007/Air-cargo-supplyML) | Compares 5 models on 20,000 air-cargo shipments to predict mode of transport from cost, weight, timing and conditions | pandas · scikit-learn · XGBoost | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MrRajput007/Air-cargo-supplyML/blob/main/aircargoMl.ipynb) |
-| [**Phishing URL Detector**](https://github.com/MrRajput007/Detecting-and-Preventing-Phishing-Attacks-Targeting-Credit-Card-Information) | Flags phishing links aimed at card details using URL features (entropy, IP hosts, keywords), with a live dashboard | scikit-learn · Gradio · Plotly | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MrRajput007/Detecting-and-Preventing-Phishing-Attacks-Targeting-Credit-Card-Information/blob/main/finalML.ipynb) |
-| [**TripAdvisor Review Scraper**](https://github.com/MrRajput007/trip-advisor-web-scrap-and-review-) | Collects hotel reviews, ratings and dates across pages into a clean dataset for sentiment analysis | requests · BeautifulSoup · pandas | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MrRajput007/trip-advisor-web-scrap-and-review-/blob/main/tripadvisor_scraper.ipynb) |
+| [**Market Agent**](https://github.com/Alpha-analyst/Market-Agent-) | Competitor-intelligence app: enter an industry and keywords, get the top competitors from live web search | Python · Streamlit · Google Custom Search API | [Run locally](https://github.com/Alpha-analyst/Market-Agent-#quick-start) |
+| [**Air Cargo Supply-Chain ML**](https://github.com/Alpha-analyst/Air-cargo-supplyML) | Compares 5 models on 20,000 air-cargo shipments to predict mode of transport from cost, weight, timing and conditions | pandas · scikit-learn · XGBoost | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Alpha-analyst/Air-cargo-supplyML/blob/main/aircargoMl.ipynb) |
+| [**Phishing URL Detector**](https://github.com/Alpha-analyst/Detecting-and-Preventing-Phishing-Attacks-Targeting-Credit-Card-Information) | Flags phishing links aimed at card details using URL features (entropy, IP hosts, keywords), with a live dashboard | scikit-learn · Gradio · Plotly | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Alpha-analyst/Detecting-and-Preventing-Phishing-Attacks-Targeting-Credit-Card-Information/blob/main/finalML.ipynb) |
+| [**TripAdvisor Review Scraper**](https://github.com/Alpha-analyst/trip-advisor-web-scrap-and-review-) | Collects hotel reviews, ratings and dates across pages into a clean dataset for sentiment analysis | requests · BeautifulSoup · pandas | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Alpha-analyst/trip-advisor-web-scrap-and-review-/blob/main/tripadvisor_scraper.ipynb) |
 
 ## Tech stack
 
@@ -65,8 +65,8 @@ I sit between **finance** and **technology**. I'm finishing an MBA in Business A
 ## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MrRajput007&show_icons=true&hide_border=true&theme=default" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrRajput007&layout=compact&hide_border=true" alt="Top languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Alpha-analyst&show_icons=true&hide_border=true&theme=default" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alpha-analyst&layout=compact&hide_border=true" alt="Top languages">
 </p>
 
 ## Education
