@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="84" viewBox="0 0 290 84" role="img" aria-label="Email: mr.subhadip.pal@gmail.com">
+<title>Email: mr.subhadip.pal@gmail.com</title>
+<style>
+@keyframes pop{0%{opacity:0;transform:scale(.2)}5%{opacity:1;transform:scale(1)}86%{opacity:1;transform:scale(1)}92%,100%{opacity:0;transform:scale(.2)}}
+@keyframes fade{0%{opacity:0;transform:translateY(6px)}5%{opacity:1;transform:translateY(0)}86%{opacity:1;transform:translateY(0)}92%,100%{opacity:0;transform:translateY(0)}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}5%{opacity:1;transform:scaleX(1)}86%{opacity:1;transform:scaleX(1)}92%,100%{opacity:0;transform:scaleX(0)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-90px)}5%{opacity:1;transform:translateY(0)}86%{opacity:1;transform:translateY(0)}92%,100%{opacity:0;transform:translateY(0)}}
+@keyframes sweep{0%{opacity:0;transform:translateX(-260px)}3%{opacity:.55}22%{opacity:.55;transform:translateX(860px)}24%,100%{opacity:0;transform:translateX(860px)}}
+@keyframes draw{0%{stroke-dashoffset:var(--len)}30%{stroke-dashoffset:0}86%{stroke-dashoffset:0}92%,100%{stroke-dashoffset:var(--len)}}
+.pop,.fade,.flip,.drop{transform-box:fill-box;transform-origin:center;animation-duration:12s;animation-iteration-count:infinite;animation-fill-mode:backwards;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+.pop{animation-name:pop}.fade{animation-name:fade}.flip{animation-name:flip}.drop{animation-name:drop;transform-origin:bottom}
+.sweep{animation:sweep 12s infinite backwards}
+.draw{animation:draw 12s infinite backwards}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.b0_8{animation-delay:0.8s}.b0_95{animation-delay:0.95s}text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}</style>
+<rect x="0.5" y="0.5" width="289" height="83" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
+<g class="pop b0_8"><rect x="30" y="31" width="30" height="22" rx="4" fill="none" stroke="#1A7F37" stroke-width="3"/><path d="M32 34 L45 46 L58 34" fill="none" stroke="#1A7F37" stroke-width="3"/></g><text class="pop b0_95" x="78" y="49" font-size="19" font-weight="700" fill="#1F2328">Email</text><text x="260" y="49" font-size="18" text-anchor="end" fill="#59636E">↗</text>
+
+</svg>

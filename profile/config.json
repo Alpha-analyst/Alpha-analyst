@@ -1,0 +1,69 @@
+{
+  "username": "Alpha-analyst",
+  "headerName": "SUBHADIP",
+  "fullName": "Subhadip Pal",
+  "role": "Finance + data analyst building equity research, valuation and audit tools in Python",
+  "location": "Kolkata, India",
+  "about": [
+    { "message": "building Alpha Terminal: a Bloomberg-style equity research terminal", "when": "now" },
+    { "message": "shipped BNY FP&A model and P2P audit analytics", "when": "this week" },
+    { "message": "shipped DCF engine that values listed and unlisted companies", "when": "this month" },
+    { "message": "learning Snowflake, Rust and FRM (self-study)", "when": "this month" },
+    { "message": "graduated MBA, Business Analytics & Finance, Woxsen", "when": "2026" },
+    { "message": "init: interned as business analyst and AI product developer", "when": "2025" }
+  ],
+  "stack": [
+    { "name": "Python", "abbr": "Py", "color": "#3776AB" },
+    { "name": "pandas", "abbr": "pd", "color": "#150458", "darkColor": "#E70488" },
+    { "name": "NumPy", "abbr": "np", "color": "#4DABCF" },
+    { "name": "scikit-learn", "abbr": "sk", "color": "#F7931E" },
+    { "name": "XGBoost", "abbr": "XG", "color": "#189FDD" },
+    { "name": "Jupyter", "abbr": "Ju", "color": "#F37626" },
+    { "name": "Streamlit", "abbr": "St", "color": "#FF4B4B" },
+    { "name": "Plotly", "abbr": "Pl", "color": "#3F4F75", "darkColor": "#7A8BC7" },
+    { "name": "SQL", "abbr": "SQL", "color": "#336791", "darkColor": "#6FA8DC" },
+    { "name": "Power BI", "abbr": "BI", "color": "#F2C811" },
+    { "name": "Excel", "abbr": "X", "color": "#217346", "darkColor": "#33A867" },
+    { "name": "JavaScript", "abbr": "JS", "color": "#C9A800", "darkColor": "#F7DF1E" },
+    { "name": "Git", "abbr": "git", "color": "#F05032" },
+    { "name": "Snowflake", "abbr": "❄", "color": "#29B5E8" },
+    { "name": "Rust", "abbr": "Rs", "color": "#B7410E", "darkColor": "#DEA584" },
+    { "name": "Figma", "abbr": "Fg", "color": "#A259FF" }
+  ],
+  "projects": [
+    {
+      "name": "alpha-terminal",
+      "url": "https://github.com/Alpha-analyst/alpha-terminal",
+      "description": "Bloomberg-style equity research terminal: charts, financials, DCF, Monte Carlo, risk and peers for any NSE/BSE/US ticker.",
+      "language": "Python",
+      "tags": ["streamlit", "dcf", "monte-carlo"]
+    },
+    {
+      "name": "dcf-valuation",
+      "url": "https://github.com/Alpha-analyst/dcf-valuation",
+      "description": "DCF engine for listed and unlisted companies, with WACC build-up, DLOM, scenarios and sensitivity heatmaps.",
+      "language": "Python",
+      "tags": ["valuation", "wacc", "dashboard"]
+    },
+    {
+      "name": "bny-fpa-model",
+      "url": "https://github.com/Alpha-analyst/bny-fpa-model",
+      "description": "Driver-based FP&A model for BNY from SEC filings: base, bull and bear forecasts with a live web app.",
+      "language": "Python",
+      "tags": ["fp&a", "forecasting", "banking"]
+    },
+    {
+      "name": "p2p-audit-analytics",
+      "url": "https://github.com/Alpha-analyst/p2p-audit-analytics",
+      "description": "Procure-to-pay audit tests on real council payments: duplicates, Benford's law, split payments and more.",
+      "language": "Python",
+      "tags": ["internal-audit", "benford", "pandas"]
+    }
+  ],
+  "links": [
+    { "type": "instagram", "label": "Instagram", "url": "https://www.instagram.com/knowntounknownanalysis/" },
+    { "type": "github", "label": "GitHub", "url": "https://github.com/Alpha-analyst" },
+    { "type": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/subhadip-pal-analyst" },
+    { "type": "email", "label": "Email", "url": "mailto:mr.subhadip.pal@gmail.com" }
+  ]
+}
