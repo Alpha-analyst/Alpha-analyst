@@ -184,6 +184,11 @@
       "type": "email",
       "label": "Email",
       "url": "mailto:mr.subhadip.pal@gmail.com"
+    },
+    {
+      "type": "story",
+      "label": "Anime story",
+      "url": "https://alpha-analyst.github.io/"
     }
   ],
   "intro": [

@@ -364,6 +364,8 @@ function linkIcon(type, x, y, c, bg) {
       return `<circle cx="${x + s / 2}" cy="${y + s / 2}" r="15" fill="${c}"/><path d="M${x + 8} ${y + 9} l3 4 h8 l3 -4 v7 a7 7 0 0 1 -14 0 z" fill="${bg}"/><rect x="${x + 12}" y="${y + 21}" width="6" height="7" rx="2" fill="${bg}"/>`;
     case "linkedin":
       return `<rect x="${x}" y="${y}" width="${s}" height="${s}" rx="5" fill="${c}"/><text x="${x + s / 2}" y="${y + 23}" font-size="19" font-weight="700" text-anchor="middle" fill="${bg}">in</text>`;
+    case "story":
+      return `<rect x="${x}" y="${y}" width="${s}" height="${s}" rx="7" fill="${c}"/><text x="${x + s / 2}" y="${y + 23}" font-size="22" font-family="serif" text-anchor="middle" fill="${bg}">α</text>`;
     default:
       return `<rect x="${x}" y="${y + 4}" width="${s}" height="${s - 8}" rx="4" fill="none" stroke="${c}" stroke-width="3"/><path d="M${x + 2} ${y + 7} L${x + s / 2} ${y + 19} L${x + s - 2} ${y + 7}" fill="none" stroke="${c}" stroke-width="3"/>`;
   }
@@ -431,7 +433,7 @@ for (const mode of ["light", "dark"]) {
     footer: footer(t),
   };
   config.projects.slice(0, 4).forEach((p, i) => (cards[`project-${i + 1}`] = project(t, p, i)));
-  config.links.slice(0, 4).forEach((l, i) => (cards[`link-${l.type}`] = linkButton(t, l, i)));
+  config.links.slice(0, 5).forEach((l, i) => (cards[`link-${l.type}`] = linkButton(t, l, i)));
   for (const [name, content] of Object.entries(cards)) {
     await writeFile(join(outDir, `${name}-${mode}.svg`), content);
     files.push(`${name}-${mode}.svg`);
@@ -464,7 +466,7 @@ ${pic("projects", "Featured projects", "100%")}
 ${p.slice(0, 2).map((x, i) => pic(`project-${i + 1}`, `${x.name}: ${x.description}`, "49%", x.url)).join(" ")}
 ${p.slice(2, 4).map((x, i) => pic(`project-${i + 3}`, `${x.name}: ${x.description}`, "49%", x.url)).join(" ")}
 
-${config.links.slice(0, 4).map((l) => pic(`link-${l.type}`, l.label, "23%", l.url)).join(" ")}
+${config.links.slice(0, 5).map((l) => pic(`link-${l.type}`, l.label, "18%", l.url)).join(" ")}
 
 ${pic("footer", "git push origin main: Everything up-to-date", "100%")}
 
