@@ -2,7 +2,7 @@
   "username": "Alpha-analyst",
   "headerName": "SUBHADIP",
   "fullName": "Subhadip Pal",
-  "role": "Business analyst + finance analyst: turning business data into insights, dashboards and valuation models",
+  "role": "Business mind. Finance brain. I turn messy data into decisions that close deals.",
   "location": "Kolkata, India",
   "about": [
     {
@@ -185,5 +185,10 @@
       "label": "Email",
       "url": "mailto:mr.subhadip.pal@gmail.com"
     }
+  ],
+  "intro": [
+    "Business mind. Finance brain. I turn messy data into decisions that close deals.",
+    "From KPIs to cash flows: I know what the business needs and what it's worth.",
+    "I find the problem like a business analyst and price it like a finance analyst."
   ]
 }

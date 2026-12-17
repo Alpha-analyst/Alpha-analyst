@@ -124,7 +124,7 @@ const GLYPHS = {
 
 // ---------- cards ----------
 function header(t, mode) {
-  const W = 1280, H = 420, a = animator("h");
+  const W = 1280, a = animator("h");
   let body = "";
   // face
   const N = avatar.size, pitch = 9, cell = 7.6, fx = 40, fy = 30;
@@ -157,13 +157,19 @@ function header(t, mode) {
   body += `<defs><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="${t.hl}" stop-opacity="0"/><stop offset=".5" stop-color="${t.hl}" stop-opacity=".9"/><stop offset="1" stop-color="${t.hl}" stop-opacity="0"/></linearGradient><clipPath id="nameclip"><rect x="${gx}" y="${gy}" width="${gw}" height="${gh}"/></clipPath></defs>`;
   body += `<g clip-path="url(#nameclip)" style="mix-blend-mode:${mode === "light" ? "soft-light" : "overlay"}"><rect class="sweep" style="animation-delay:3.6s" x="${gx}" y="${gy}" width="200" height="${gh}" fill="url(#sw)"/></g>`;
   // role + location
-  let y = gy + gh + 44;
-  for (const line of wrap(config.role, 58)) {
-    body += `<text class="${a.cls(1.2)}" x="${gx}" y="${y}" font-size="21" fill="${t.text}">${esc(line)}</text>`;
-    y += 30;
-  }
+  let y = gy + gh + 40;
+  (config.intro || [config.role]).forEach((para, pi) => {
+    for (const line of wrap(para, pi === 0 ? 56 : 64)) {
+      const style = pi === 0 ? `font-size="21" font-weight="700" fill="${t.text}"` : `font-size="18" fill="${t.muted}"`;
+      body += `<text class="${a.cls(1.2 + pi * 0.35)}" x="${gx}" y="${y}" ${style}>${esc(line)}</text>`;
+      y += pi === 0 ? 29 : 25;
+    }
+    y += 8;
+  });
+  y += 6;
   body += `<g class="${a.cls(1.4)}"><rect x="${gx}" y="${y - 3}" width="10" height="10" rx="2" fill="${t.accent}" transform="translate(0,-9)"/><text x="${gx + 18}" y="${y}" font-size="17" fill="${t.muted}">${esc(config.location)}  ·  @${esc(config.username)}</text></g>`;
-  return svg(W, H, t, body, a.css(), { title: `${config.fullName}: ${config.role}, ${config.location}` });
+  const H = Math.max(420, y + 30);
+  return svg(W, H, t, body, a.css(), { title: `${config.fullName}: ${(config.intro || [config.role]).join(" ")} ${config.location}` });
 }
 
 function about(t) {
