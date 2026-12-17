@@ -315,7 +315,7 @@ function streak(t) {
   body += `<text x="${gx + 128}" y="${H - 30}" font-size="13" fill="${t.muted}">More</text>`;
   return svg(W, H, t, body, a.css() + b.css(), {
     sample: data.sample,
-    title: `${data.totalContributions} contributions in the last year; current streak ${info.current} days; longest streak ${L.len} days`,
+    title: `${data.totalContributions} contributions in the last year; current streak ${info.current} day${info.current === 1 ? "" : "s"}; longest streak ${L.len} day${L.len === 1 ? "" : "s"}`,
   }).replace(/class="k /g, 'class="pop ').replace(/class="kk /g, 'class="pop ');
 }
 
