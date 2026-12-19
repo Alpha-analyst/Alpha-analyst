@@ -120,6 +120,28 @@
   ],
   "projects": [
     {
+      "name": "finaudit-ai",
+      "url": "https://github.com/Alpha-analyst/finaudit-ai",
+      "description": "Audits DCF models and AI-written notes against the annual report, with exact decimal maths. Live demo on Render.",
+      "language": "Python",
+      "tags": [
+        "audit",
+        "ai-checks",
+        "fastapi"
+      ]
+    },
+    {
+      "name": "business-detective",
+      "url": "https://github.com/Alpha-analyst/business-detective",
+      "description": "Finds why a business metric changed: root-cause drill-down, what-if scenarios and an ask-your-data AI analyst. Live demo on Render.",
+      "language": "Python",
+      "tags": [
+        "root-cause",
+        "duckdb",
+        "text-to-sql"
+      ]
+    },
+    {
       "name": "alpha-terminal",
       "url": "https://github.com/Alpha-analyst/alpha-terminal",
       "description": "Bloomberg-style equity research terminal: charts, financials, DCF, Monte Carlo, risk and peers for any NSE/BSE/US ticker.",
@@ -161,6 +183,17 @@
         "internal-audit",
         "benford",
         "pandas"
+      ]
+    },
+    {
+      "name": "finengine",
+      "url": "https://github.com/Alpha-analyst/finengine",
+      "description": "Shared finance engine behind FinAudit AI and Business Detective: PDF and Excel reading, exact maths and source tracking.",
+      "language": "Python",
+      "tags": [
+        "library",
+        "decimal",
+        "pdf"
       ]
     }
   ],
