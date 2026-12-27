@@ -6,20 +6,20 @@
   "location": "Kolkata, India",
   "about": [
     {
-      "message": "building Alpha Terminal: a Bloomberg-style equity research terminal",
-      "when": "now"
+      "message": "shipped Hedge Fund NAV Pack: trades to NAV with broker reconciliation",
+      "when": "Dec 25"
     },
     {
-      "message": "shipped BNY FP&A model and P2P audit analytics",
-      "when": "this week"
+      "message": "shipped GST revenue dashboard and two quant finance games",
+      "when": "Dec 24"
     },
     {
-      "message": "shipped DCF engine that values listed and unlisted companies",
-      "when": "this month"
+      "message": "shipped DealLens AI, Credit Risk Copilot and FinBench India",
+      "when": "Dec 22"
     },
     {
       "message": "learning Snowflake, Rust and FRM (self-study)",
-      "when": "this month"
+      "when": "ongoing"
     },
     {
       "message": "graduated MBA, Business Analytics & Finance, Woxsen",
@@ -120,6 +120,28 @@
   ],
   "projects": [
     {
+      "name": "deallens-ai",
+      "url": "https://github.com/Alpha-analyst/deallens-ai",
+      "description": "PE-style due diligence on real Indian company financials: forensic red flags, quality of earnings, DCF, comps, LBO and an IC memo.",
+      "language": "Python",
+      "tags": [
+        "private-equity",
+        "lbo",
+        "ic-memo"
+      ]
+    },
+    {
+      "name": "hedge-fund-nav-pack",
+      "url": "https://github.com/Alpha-analyst/hedge-fund-nav-pack",
+      "description": "Month-end NAV for a fictional long/short fund in Excel: trades to NAV per unit, broker reconciliation and five planted breaks found.",
+      "language": "Python",
+      "tags": [
+        "fund-accounting",
+        "nav",
+        "excel"
+      ]
+    },
+    {
       "name": "finaudit-ai",
       "url": "https://github.com/Alpha-analyst/finaudit-ai",
       "description": "Audits DCF models and AI-written notes against the annual report, with exact decimal maths. Live demo on Render.",
@@ -128,6 +150,17 @@
         "audit",
         "ai-checks",
         "fastapi"
+      ]
+    },
+    {
+      "name": "credit-risk-copilot",
+      "url": "https://github.com/Alpha-analyst/credit-risk-copilot",
+      "description": "Explainable credit scorecard and credit memo for Indian corporate borrowers: leverage, coverage, DSCR, liquidity and a rating view.",
+      "language": "Python",
+      "tags": [
+        "credit-risk",
+        "scorecard",
+        "dscr"
       ]
     },
     {
@@ -153,14 +186,14 @@
       ]
     },
     {
-      "name": "dcf-valuation",
-      "url": "https://github.com/Alpha-analyst/dcf-valuation",
-      "description": "DCF engine for listed and unlisted companies, with WACC build-up, DLOM, scenarios and sensitivity heatmaps.",
+      "name": "finbench-india",
+      "url": "https://github.com/Alpha-analyst/finbench-india",
+      "description": "Can AI do Indian finance correctly? 60 tasks on real annual-report and NSE data, from statement maths to knowing when to decline.",
       "language": "Python",
       "tags": [
-        "valuation",
-        "wacc",
-        "dashboard"
+        "benchmark",
+        "llm-eval",
+        "nse"
       ]
     },
     {
@@ -172,28 +205,6 @@
         "fp&a",
         "forecasting",
         "banking"
-      ]
-    },
-    {
-      "name": "p2p-audit-analytics",
-      "url": "https://github.com/Alpha-analyst/p2p-audit-analytics",
-      "description": "Procure-to-pay audit tests on real council payments: duplicates, Benford's law, split payments and more.",
-      "language": "Python",
-      "tags": [
-        "internal-audit",
-        "benford",
-        "pandas"
-      ]
-    },
-    {
-      "name": "finengine",
-      "url": "https://github.com/Alpha-analyst/finengine",
-      "description": "Shared finance engine behind FinAudit AI and Business Detective: PDF and Excel reading, exact maths and source tracking.",
-      "language": "Python",
-      "tags": [
-        "library",
-        "decimal",
-        "pdf"
       ]
     }
   ],
